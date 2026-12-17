@@ -1,5 +1,5 @@
 # specify the node base image with your desired version node:<version>
-FROM node:26.12.1
+FROM node:26.15.1
 
 ADD . /src
 WORKDIR /src
